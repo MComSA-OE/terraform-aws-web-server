@@ -1,0 +1,11 @@
+# Copy to terraform.tfvars and adjust. terraform.tfvars is ignored by Git.
+
+aws_region    = "eu-central-1"
+project_name  = "web-server"
+environment   = "dev"
+instance_type = "t3.micro"
+
+# Optional: allow SSH from your own public IP (e.g. "203.0.113.25/32").
+# Leave empty to connect only through SSM Session Manager.
+ssh_allowed_cidrs = []
+key_name          = null

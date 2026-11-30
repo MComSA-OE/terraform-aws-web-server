@@ -1,0 +1,18 @@
+# Local provider plugins and modules
+.terraform/
+
+# State files can contain secrets and must never be committed
+*.tfstate
+*.tfstate.*
+
+# Real variable values
+*.tfvars
+*.tfvars.json
+
+# Crash logs and local overrides
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
